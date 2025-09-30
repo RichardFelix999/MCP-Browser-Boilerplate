@@ -1,6 +1,18 @@
 # MCP Server Boilerplate
 
-A starter template for building MCP (Model Context Protocol) servers. This boilerplate provides a clean foundation for creating your own MCP server that can integrate with Claude, Cursor, or other MCP-compatible AI assistants.
+A starter template for building MCP (Model Context Protocol) servers that gives AI assistants the ability to interact directly with your web browser. With this server, Claude, Cursor, or any other MCP-compatible assistant can browse the web, extract content, and act on webpages through standardized tools and resources.
+
+## What You Can Do With This Repo
+
+- Open a webpage in your browser
+
+- Search the web dynamically from your AI assistant
+
+- Extract page text, titles, and metadata
+
+- Interact with webpage content (e.g., scrape sections, follow links)
+
+- Build custom browsing actions as MCP tool
 
 ## Purpose
 
